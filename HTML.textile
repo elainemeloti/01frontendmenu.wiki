@@ -1,4 +1,4 @@
-@
+@ @
 * {
 	margin: 0;
 	padding: 0;
@@ -31,4 +31,3 @@ body {
 		border-bottom: 1px solid #FFF;
 	}
 }
-@
