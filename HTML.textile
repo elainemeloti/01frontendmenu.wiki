@@ -13,7 +13,6 @@
 		<a href="">EXPERIENTE</a>
 		<a href="">PORTFÓLIO</a>
 		<a href="">CONTATO</a>
-		
 	</nav>
 </body>
 </html>
