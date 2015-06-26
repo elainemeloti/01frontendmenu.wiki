@@ -1,6 +1,4 @@
-(({}))Arquivo CSS
-
-* {
+@* {
 	margin: 0;
 	padding: 0;
 	text-decoration: none;
@@ -31,5 +29,4 @@ body {
 		display: block;
 		border-bottom: 1px solid #FFF;
 	}
-}
-(({}))
+}@
